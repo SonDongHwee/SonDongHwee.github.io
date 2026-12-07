@@ -1,0 +1,35 @@
+---
+layout: archive
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+{% assign cv = site.data.resume %}
+
+<div class="tl-section">
+  <h2>Research Interests</h2>
+  <ul class="tl-interests">{% for i in cv.interests %}<li>{{ i }}</li>{% endfor %}</ul>
+</div>
+
+<div class="tl-section">
+  <h2>Education</h2>
+  <div class="tl-list">{% for item in cv.education %}{% include timeline-item.html item=item %}{% endfor %}</div>
+</div>
+
+<div class="tl-section">
+  <h2>Work Experience</h2>
+  <div class="tl-list">{% for item in cv.experience %}{% include timeline-item.html item=item %}{% endfor %}</div>
+</div>
+
+<div class="tl-section">
+  <h2>Projects and Research</h2>
+  <div class="tl-list">{% for item in cv.projects %}{% include timeline-item.html item=item %}{% endfor %}</div>
+</div>
+
+<div class="tl-section">
+  <h2>Honors and Awards</h2>
+  <div class="tl-list">{% for item in site.data.awards %}{% include timeline-item.html item=item %}{% endfor %}</div>
+</div>

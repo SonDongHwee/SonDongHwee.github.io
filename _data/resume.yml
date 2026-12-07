@@ -1,0 +1,70 @@
+# Content of the /cv/ page (from the CV PDF). Honors and Awards come from awards.yml.
+# Item fields: date (badge), title, meta (right-aligned), org, description (italic), tags (chips).
+
+interests:
+  - "Computer Systems"
+  - "Efficient ML/DL"
+  - "Systems for ML/DL"
+  - "Accelerated Computing"
+
+education:
+  - date: "Mar 2026 – Present"
+    title: "M.S./Ph.D. in Electrical and Computer Engineering"
+    meta: "Gwanak-gu, Seoul"
+    org: "Seoul National University"
+  - date: "Mar 2021 – Aug 2025"
+    title: "B.S. in Electrical and Computer Engineering"
+    meta: "Gwanak-gu, Seoul"
+    org: "Seoul National University"
+
+experience:
+  - date: "Dec 2024 – Feb 2026"
+    title: "VLSI Lab (Very Large Scale Integration Lab)"
+    meta: "Advisor: Jae-Joon Kim"
+    org: "Lab Intern, Seoul National University"
+    tags: ["Neural Network Hardware"]
+  - date: "Jun 2024 – Aug 2024"
+    title: "AISys Lab (Accelerated Intelligent Systems Lab)"
+    meta: "Advisor: Jinho Lee"
+    org: "Lab Intern, Seoul National University"
+    tags: ["Distributed Deep Learning", "Diffusion Model Inference Acceleration"]
+  - date: "Mar 2024 – Jan 2025"
+    title: "ISDL (Integrated System Design Lab)"
+    meta: "Advisor: Deog-Kyun Jung"
+    org: "Lab Intern, Seoul National University"
+    tags: ["Hardware System Design", "Efficient Charge Recovery Logic"]
+  - date: "Jan 2024 – Jun 2024"
+    title: "Rebellions Inc."
+    org: "AI Accelerator & System, HW Team"
+    tags: ["LLM Profiling", "Triton Inference Server", "Performance Analysis", "gem5 Simulation", "OpenAI Triton Compiler"]
+  - date: "Jul 2023 – Aug 2023"
+    title: "ARC Lab (Architecture and Code Optimization Lab)"
+    meta: "Advisor: Jae W. Lee"
+    org: "Lab Intern, Seoul National University"
+    tags: ["3D Point Cloud", "CUDA"]
+
+projects:
+  - date: "Spring 2025"
+    title: "NVIDIA GTC 2025"
+    meta: "San Jose, CA"
+    org: "High-Throughput LLM Serving on Edge Devices"
+  - date: "Summer 2024"
+    title: "Samsung Computer Engineering Challenge 2024"
+    meta: "SAIT"
+    org: "On-device LLM Inference Acceleration"
+  - date: "Spring 2024"
+    title: "AI Accelerator Design Competition"
+    org: "Inference Chip for YOLOv6"
+  - date: "Fall 2023"
+    title: "Artificial Intelligence Semiconductor Idea Competition"
+    org: "Inference Chip for Window-based PCT via Sparsity Scheduling"
+  - date: "Summer 2023"
+    title: "Optimizing CUDA Kernels for 3D Point Clouds"
+    meta: "ARC Lab, Advisor: Jae W. Lee"
+    org: "Kernel Fusion of Window-based PCT via Permutation and Packing"
+  - date: "Winter 2022"
+    title: "Ambient AI Bootcamp & Competition"
+    org: "Personal Fitness Motion Analyzer"
+  - date: "Spring 2022"
+    title: "SNU ZERO, Team VISION"
+    org: "International College Student Creative Car Competition"

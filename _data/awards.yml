@@ -1,0 +1,33 @@
+# Honors and Awards, shown on /awards/ in this order (newest first).
+# Fields: date (badge text), title, org (optional), description (optional, italic).
+
+- date: "Fall 2026"
+  title: "3rd Prize - FuriosaAI NPU Model Optimization Competition"
+  org: "MOA Workshop @ MICRO 2026"
+
+- date: "Summer 2024"
+  title: "3rd Prize - Samsung Computer Engineering Challenge 2024"
+  org: "Samsung Advanced Institute of Technology (SAIT)"
+  description: "Team leader; on-device LLM inference acceleration."
+
+- date: "Spring 2024"
+  title: "Grand Prize (1st rank) - AI Accelerator Design Competition"
+  org: "POLARIS"
+  description: "Inference chip for YOLOv6."
+
+- date: "2024"
+  title: "Semiconductor Track Scholar"
+  org: "Semiconductor Specialized University"
+
+- date: "2024"
+  title: "18th Semiconductor Scholar"
+  org: "Korea Semiconductor Industry Association (KSIA)"
+
+- date: "Fall 2023"
+  title: "Grand Prize - Artificial Intelligence Semiconductor Idea Competition"
+  org: "IITP Director Award, SNU President Award"
+  description: "Team leader; inference chip for window-based PCT via sparsity scheduling."
+
+- date: "Spring 2023, Fall 2023"
+  title: "Merit-based Scholarship"
+  org: "Seoul National University"

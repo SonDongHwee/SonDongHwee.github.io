@@ -1,0 +1,14 @@
+---
+layout: archive
+title: "Honors and Awards"
+permalink: /awards/
+author_profile: true
+redirect_from:
+  - /talks/
+---
+
+<div class="tl-list">
+{% for award in site.data.awards %}
+  {% include timeline-item.html item=award %}
+{% endfor %}
+</div>
