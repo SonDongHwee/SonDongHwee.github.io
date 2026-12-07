@@ -1,0 +1,21 @@
+# Publications on /publications/, newest first.
+# authors is HTML: wrap my name in <b>, add <sup>*</sup> for equal contribution.
+# image is a path under /images/. links: list of {name, url}.
+
+- title: "Rotation-Aligned Key Channel Pruning for Efficient Vision-Language Model Inference"
+  authors: "Beomseok Kang, Dongwon Jo, Jiwon Song, <b>Donghwee Son</b>, Jae-Joon Kim"
+  venue: "arXiv preprint arXiv:2605.19218"
+  year: 2026
+  image: "publications/rotatek.png"
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2605.19218"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2605.19218"
+
+- title: "High Throughput LLM Serving on Edge Device"
+  authors: "Jeongjun Kim<sup>*</sup>, <b>Donghwee Son</b><sup>*</sup>, Jun Sung<sup>*</sup>, Nam-Joon Kim, Hyungon Ryu, Hyuk-jae Lee"
+  venue: "NVIDIA GTC (Poster)"
+  year: 2025
+  image: "publications/gtc2025.png"
+  note: "* Equal contribution"

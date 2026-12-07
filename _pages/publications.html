@@ -5,32 +5,25 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+<div class="pub-list">
+{% for pub in site.data.publications %}
+  <div class="pub-item">
+    {% if pub.image %}
+    <a class="pub-thumb" href="{{ base_path }}/images/{{ pub.image }}">
+      <img src="{{ base_path }}/images/{{ pub.image }}" alt="{{ pub.title }}" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="pub-body">
+      <div class="pub-title">{{ pub.title }}</div>
+      <div class="pub-authors">{{ pub.authors }}</div>
+      <div class="pub-venue"><i>{{ pub.venue }}</i>, {{ pub.year }}</div>
+      {% if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
+      {% if pub.links %}
+      <div class="pub-links">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</div>
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+    </div>
+  </div>
+{% endfor %}
+</div>
